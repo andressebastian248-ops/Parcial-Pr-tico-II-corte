@@ -38,6 +38,6 @@ else:
     estado = "Pierde"
 
 # Mostrar resultados
-print("\n--- RESULTADOS ---")
+print("\nRESULTADOS")
 print(f"Nota final: {nota_final:.2f}")
 print(f"Condición del estudiante: {estado}")
